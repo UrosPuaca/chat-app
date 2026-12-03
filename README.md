@@ -7,8 +7,7 @@ A real-time chat built with Spring Boot microservices and a React frontend. Mess
 ## Screenshots
 <img width="901" height="441" alt="chat (1)" src="https://github.com/user-attachments/assets/c995a2a2-15e4-4693-9f63-4e8ede522114" />
 <img width="901" height="442" alt="profile-themes" src="https://github.com/user-attachments/assets/cf009e9e-2cbf-4859-b01c-5d52aee70425" />
-
-
+<img width="901" height="439" alt="typing-online" src="https://github.com/user-attachments/assets/3e1f24c3-f2db-47f9-8d66-ff3fb12f06d1" />
 
 
 ## Features
