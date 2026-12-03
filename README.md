@@ -5,8 +5,11 @@
 A real-time chat built with Spring Boot microservices and a React frontend. Messages are delivered over WebSocket/STOMP with delivery and read receipts, typing indicators, reactions and replies. Online presence is shared between services through Redis Pub/Sub, all traffic goes through an API gateway that validates JWT tokens, and message sending is rate-limited with a Redis-backed token bucket.
 
 ## Screenshots
+<img width="901" height="441" alt="chat (1)" src="https://github.com/user-attachments/assets/c995a2a2-15e4-4693-9f63-4e8ede522114" />
+<img width="901" height="442" alt="profile-themes" src="https://github.com/user-attachments/assets/cf009e9e-2cbf-4859-b01c-5d52aee70425" />
 
-![Chat](docs/screenshots/chat.png)
+
+
 
 ## Features
 
@@ -45,6 +48,8 @@ A real-time chat built with Spring Boot microservices and a React frontend. Mess
 | `front`    | 5173 | React client |
 
 Each service has its own database (database-per-service).
+<img width="1132" height="770" alt="architecture" src="https://github.com/user-attachments/assets/d0b1d99d-6ee8-460c-be0e-fcb164ee6137" />
+
 
 ## Tech Stack
 
